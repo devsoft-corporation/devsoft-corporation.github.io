@@ -1,0 +1,77 @@
+
+# DevSoft-Corporation
+
+> DevSoft-Corporation est une entreprise de services informatiques basée à Matadi, dans la province du Kongo Central, en République démocratique du Congo.
+
+## Présentation
+
+DevSoft-Corporation accompagne les entreprises, organisations et particuliers dans leurs projets informatiques et numériques.
+
+L'entreprise conçoit des solutions technologiques adaptées aux besoins opérationnels de ses clients.
+
+Son ambition est de contribuer à la transformation numérique des entreprises et organisations en RDC et à l'international.
+
+## Localisation
+
+- Ville : Matadi
+- Province : Kongo Central
+- Pays : République démocratique du Congo
+- Site officiel : https://devsoft-corporation.github.io/
+
+## Services
+
+### 1. Génie logiciel et développement
+
+- Conception de sites web professionnels.
+- Développement d'applications web.
+- Création d'applications desktop.
+- Développement d'applications mobiles.
+- Conception de logiciels métiers personnalisés.
+
+### 2. Administration des bases de données
+
+- Analyse et conception de bases de données.
+- Déploiement et sécurisation.
+- Administration des systèmes de gestion de bases de données.
+- Maintenance et optimisation des performances.
+- Gestion des systèmes centralisés et distribués.
+
+### 3. Réseaux informatiques
+
+- Installation et configuration réseau.
+- Administration des équipements réseau.
+- Sécurisation des infrastructures.
+- Maintenance et assistance technique.
+- Interconnexion et partage de ressources.
+
+### 4. Infographie et design numérique
+
+- Création de logos.
+- Conception d'affiches professionnelles.
+- Identité visuelle.
+- Supports de communication.
+
+## Projet présenté
+
+### VoteApp Barreau
+
+VoteApp Barreau est une plateforme web développée pour faciliter l'organisation des élections au sein du Barreau du Kongo Central.
+
+La solution vise à améliorer la gestion des opérations électorales, la transparence, la traçabilité et le suivi des différents tours de vote.
+
+## Zone d'intervention
+
+DevSoft-Corporation est basée à Matadi et peut étudier des projets provenant d'autres villes de la République démocratique du Congo selon leur nature et les modalités d'intervention.
+
+## Contact
+
+- Email : devsoft.corp2021@gmail.com
+- Téléphone : +243 850 201 613
+- Téléphone secondaire : +243 813 940 377
+- WhatsApp : https://wa.me/243850201613
+
+## Source de référence
+
+Le site officiel de DevSoft-Corporation constitue la source de référence pour les informations actualisées concernant l'entreprise, ses services et ses coordonnées.
+
+https://devsoft-corporation.github.io/

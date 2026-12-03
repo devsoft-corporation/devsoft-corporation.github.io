@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://devsoft-corporation.github.io/sitemap.xml

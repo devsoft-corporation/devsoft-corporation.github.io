@@ -1,15 +1,98 @@
+
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-CD">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DevSoft-Corporation | Solutions numériques sur mesure</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DevSoft-Corporation | Développement logiciel et services informatiques à Matadi</title>
+
+  <!-- SEO -->
+  <meta name="description" content="DevSoft-Corporation est une entreprise informatique basée à Matadi, au Kongo Central, en RDC. Développement logiciel, applications web, bases de données, réseaux informatiques et design numérique.">
+
+  <meta name="keywords" content="DevSoft-Corporation, développement logiciel Matadi, développeur web RDC, logiciel sur mesure, application web, DBA, administration bases de données, réseaux informatiques, infographie, Kongo Central">
+
+  <meta name="author" content="DevSoft-Corporation">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="googlebot" content="index, follow">
+  <meta name="theme-color" content="#163a70">
+
+  <!-- Référencement géographique -->
+  <meta name="geo.region" content="CD-KC">
+  <meta name="geo.placename" content="Matadi, Kongo Central, République démocratique du Congo">
+
+  <!-- URL canonique -->
+  <link rel="canonical" href="https://devsoft-corporation.github.io/">
+
+  <!-- Langue -->
+  <link rel="alternate" hreflang="fr-CD" href="https://devsoft-corporation.github.io/">
+  <link rel="alternate" hreflang="x-default" href="https://devsoft-corporation.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:site_name" content="DevSoft-Corporation">
+  <meta property="og:title" content="DevSoft-Corporation | Solutions numériques à Matadi et en RDC">
+  <meta property="og:description" content="Nous concevons des logiciels, applications web, solutions de bases de données, réseaux informatiques et supports de communication numérique.">
+  <meta property="og:url" content="https://devsoft-corporation.github.io/">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="DevSoft-Corporation | Solutions numériques">
+  <meta name="twitter:description" content="Développement logiciel, bases de données, réseaux et design numérique à Matadi et en RDC.">
+
+  <!-- Ressources externes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Données structurées Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://devsoft-corporation.github.io/#organization",
+    "name": "DevSoft-Corporation",
+    "url": "https://devsoft-corporation.github.io/",
+    "description": "Entreprise de services informatiques basée à Matadi, spécialisée dans le développement logiciel, les applications web, l'administration de bases de données, les réseaux informatiques et le design numérique.",
+    "email": "devsoft.corp2021@gmail.com",
+    "telephone": "+243850201613",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Matadi",
+      "addressRegion": "Kongo Central",
+      "addressCountry": "CD"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Matadi"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Kongo Central"
+      },
+      {
+        "@type": "Country",
+        "name": "République démocratique du Congo"
+      }
+    ],
+    "knowsAbout": [
+      "Développement logiciel",
+      "Développement web",
+      "Développement d'applications mobiles",
+      "Administration de bases de données",
+      "Réseaux informatiques",
+      "Infographie",
+      "Design numérique"
+    ],
+    "priceRange": "Sur devis"
+  }
+  </script>
 
   <style>
     :root {
@@ -24,10 +107,13 @@
       font-family: 'Poppins', sans-serif;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       color: var(--text);
       background: #ffffff;
-      scroll-behavior: smooth;
     }
 
     .navbar {
@@ -42,21 +128,7 @@
       letter-spacing: 0.4px;
       display: flex;
       align-items: center;
-      gap: 12px;
       text-decoration: none;
-    }
-
-    .brand-logo {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .brand-logo img {
-      height: 52px;
-      width: auto;
-      display: block;
     }
 
     .brand-text {
@@ -105,7 +177,7 @@
         linear-gradient(135deg, rgba(22,58,112,0.96), rgba(13,31,60,0.92)),
         url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80') center/cover;
       color: white;
-      padding-top: 90px;
+      padding: 120px 0 70px;
     }
 
     .hero-badge {
@@ -175,7 +247,7 @@
       border-radius: 22px;
       padding: 30px;
       height: 100%;
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.05);
+      box-shadow: 0 12px 28px rgba(15,23,42,0.05);
     }
 
     .card-soft {
@@ -185,13 +257,13 @@
       padding: 28px;
       height: 100%;
       background: white;
-      box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 15px 35px rgba(15,23,42,0.08);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
     .card-soft:hover {
       transform: translateY(-6px);
-      box-shadow: 0 22px 40px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 22px 40px rgba(15,23,42,0.12);
     }
 
     .icon-box {
@@ -216,23 +288,22 @@
       margin-bottom: 22px;
       font-size: 5rem;
       color: white;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
     }
 
     .service-image.software {
-      background: linear-gradient(135deg, #163a70, #2b6cb0);
+      background: linear-gradient(135deg,#163a70,#2b6cb0);
     }
 
     .service-image.database {
-      background: linear-gradient(135deg, #0d1f3c, #355c9a);
+      background: linear-gradient(135deg,#0d1f3c,#355c9a);
     }
 
     .service-image.design {
-      background: linear-gradient(135deg, #2b6cb0, #5a8fd8);
+      background: linear-gradient(135deg,#2b6cb0,#5a8fd8);
     }
 
     .service-image.network {
-      background: linear-gradient(135deg, #183153, #2f80ed);
+      background: linear-gradient(135deg,#183153,#2f80ed);
     }
 
     .service-list li,
@@ -246,14 +317,14 @@
     }
 
     .stats {
-      background: linear-gradient(135deg, #f8fbff, #eef4fb);
+      background: linear-gradient(135deg,#f8fbff,#eef4fb);
     }
 
     .stat-box {
       background: white;
       border-radius: 20px;
       padding: 28px;
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+      box-shadow: 0 12px 28px rgba(15,23,42,0.06);
       text-align: center;
       height: 100%;
     }
@@ -269,14 +340,14 @@
       border-radius: 22px;
       padding: 26px;
       height: 100%;
-      background: linear-gradient(180deg, #ffffff, #f7fbff);
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+      background: linear-gradient(180deg,#ffffff,#f7fbff);
+      box-shadow: 0 12px 28px rgba(15,23,42,0.07);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
     .advantage-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.11);
+      box-shadow: 0 18px 36px rgba(15,23,42,0.11);
     }
 
     .advantage-icon {
@@ -301,7 +372,7 @@
     }
 
     .project-card .top {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      background: linear-gradient(135deg,var(--primary),var(--secondary));
       color: white;
       padding: 28px;
     }
@@ -311,10 +382,10 @@
     }
 
     .contact-wrap {
-      background: linear-gradient(135deg, #ffffff, #f6f9fc);
+      background: linear-gradient(135deg,#ffffff,#f6f9fc);
       border-radius: 24px;
       padding: 34px;
-      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 16px 38px rgba(15,23,42,0.08);
     }
 
     footer {
@@ -347,6 +418,21 @@
       transition: 0.3s ease;
     }
 
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 10px;
+      z-index: 2000;
+      background: white;
+      color: var(--primary);
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+
+    .skip-link:focus {
+      left: 10px;
+    }
+
     @media (max-width: 991px) {
       .hero {
         text-align: center;
@@ -355,95 +441,133 @@
       .hero h1 {
         font-size: 2.3rem;
       }
-
-      .brand-logo img {
-        height: 44px;
-      }
     }
   </style>
 </head>
+
 <body>
 
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="#home">
-        <span class="brand-text">
-          DevSoft-Corporation
-          <small>Solutions numériques</small>
-        </span>
-      </a>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+<nav class="navbar navbar-expand-lg fixed-top" aria-label="Navigation principale">
+  <div class="container">
 
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projet phare</a></li>
-          <li class="nav-item"><a class="nav-link" href="#team">Équipe</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-            <a class="btn btn-brand" href="#contact">Demander un devis</a>
-          </li>
-        </ul>
-      </div>
+    <a class="navbar-brand" href="#home">
+      <span class="brand-text">
+        DevSoft-Corporation
+        <small>Solutions numériques</small>
+      </span>
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Ouvrir le menu de navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projet phare</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Équipe</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+          <a class="btn btn-brand" href="#contact">Demander un devis</a>
+        </li>
+      </ul>
     </div>
-  </nav>
 
+  </div>
+</nav>
+
+<main id="main-content">
+
+  <!-- ACCUEIL -->
   <section class="hero" id="home">
     <div class="container">
       <div class="row align-items-center g-4">
+
         <div class="col-lg-7">
-          <div class="hero-badge">Innovation • Performance • Accompagnement</div>
-          <h1>L'innovation avec créativité mêlée aux pensées les plus simples.</h1>
+          <div class="hero-badge">
+            Innovation • Performance • Accompagnement
+          </div>
+
+          <h1>
+            Développement logiciel et solutions numériques sur mesure à Matadi
+          </h1>
+
           <p>
-            DevSoft-Corporation accompagne les entreprises, organisations et particuliers
-            dans leur transformation digitale avec des solutions performantes, fiables
-            et pensées selon les réalités locales et internationales.
+            Basée à Matadi, dans la province du Kongo Central en République
+            démocratique du Congo, DevSoft-Corporation accompagne les entreprises,
+            organisations et particuliers dans leur transformation numérique
+            grâce au développement de logiciels, d'applications web,
+            à l'administration de bases de données, aux réseaux informatiques
+            et au design numérique.
           </p>
+
           <div class="d-flex flex-wrap gap-3 justify-content-lg-start justify-content-center">
-            <a href="#services" class="btn btn-light btn-lg px-4">Découvrir nos services</a>
-            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Nous contacter</a>
+            <a href="#services" class="btn btn-light btn-lg px-4">
+              Découvrir nos services
+            </a>
+
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">
+              Nous contacter
+            </a>
           </div>
         </div>
 
         <div class="col-lg-5">
           <div class="hero-card">
             <h5>Pourquoi nous faire confiance ?</h5>
+
             <ul class="mb-0 check-list">
               <li>Développements sur mesure selon vos besoins</li>
               <li>Solutions fiables, modernes et évolutives</li>
-              <li>Respect des délais et accompagnement technique</li>
+              <li>Accompagnement technique</li>
               <li>Compréhension des besoins locaux</li>
               <li>Approche orientée résultats</li>
             </ul>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- PRESENTATION -->
   <section class="section" id="about">
     <div class="container">
+
       <div class="text-center mb-5">
         <div class="small-title">À propos</div>
-        <h2 class="section-title">Votre partenaire digital de confiance</h2>
+
+        <h2 class="section-title">
+          Votre partenaire numérique de confiance
+        </h2>
+
         <p class="section-subtitle">
-          Une entreprise spécialisée dans les solutions informatiques et numériques,
-          dédiée à l’accompagnement de ses clients vers une transformation digitale efficace.
+          Une entreprise de services informatiques basée à Matadi,
+          dédiée à l'accompagnement des entreprises et organisations
+          dans leurs projets de transformation numérique.
         </p>
       </div>
 
       <div class="row g-4">
+
         <div class="col-md-4">
           <div class="about-box">
             <h4 class="mb-3">Qui sommes-nous ?</h4>
+
             <p class="mb-0">
-              DevSoft-Corporation est une entreprise spécialisée dans les solutions informatiques et numériques.
-              Nous concevons des outils performants, fiables et adaptés aux besoins des organisations,
+              DevSoft-Corporation est une entreprise spécialisée dans les
+              solutions informatiques et numériques. Nous concevons des outils
+              performants, fiables et adaptés aux besoins des organisations,
               entreprises et particuliers.
             </p>
           </div>
@@ -452,9 +576,11 @@
         <div class="col-md-4">
           <div class="about-box">
             <h4 class="mb-3">Notre mission</h4>
+
             <p class="mb-0">
-              Fournir des solutions technologiques sur mesure qui optimisent la gestion,
-              améliorent la productivité et soutiennent la croissance durable de nos clients.
+              Fournir des solutions technologiques sur mesure qui optimisent
+              la gestion, améliorent la productivité et soutiennent
+              la croissance durable de nos clients.
             </p>
           </div>
         </div>
@@ -462,156 +588,235 @@
         <div class="col-md-4">
           <div class="about-box">
             <h4 class="mb-3">Notre vision</h4>
+
             <p class="mb-0">
-              Devenir une référence en ingénierie logicielle et services numériques en RDC,
-              en proposant des solutions innovantes, durables et orientées résultats.
+              Devenir une référence en ingénierie logicielle et services
+              numériques en RDC, en proposant des solutions innovantes,
+              durables et orientées résultats.
             </p>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- CHIFFRES CLES -->
   <section class="section stats">
     <div class="container">
       <div class="row g-4">
+
         <div class="col-md-4">
           <div class="stat-box">
             <h3>100%</h3>
             <p class="mb-0">Solutions personnalisées</p>
           </div>
         </div>
+
         <div class="col-md-4">
           <div class="stat-box">
             <h3>24/7</h3>
             <p class="mb-0">Engagement et accompagnement</p>
           </div>
         </div>
+
         <div class="col-md-4">
           <div class="stat-box">
             <h3>+4</h3>
-            <p class="mb-0">Domaines d’expertise clés</p>
+            <p class="mb-0">Domaines d'expertise clés</p>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- NOS ATOUTS -->
   <section class="section bg-light" id="atouts">
     <div class="container">
+
       <div class="text-center mb-5">
         <div class="small-title">Nos atouts</div>
-        <h2 class="section-title">Ce qui fait la différence de DevSoft-Corporation</h2>
+
+        <h2 class="section-title">
+          Ce qui fait la différence de DevSoft-Corporation
+        </h2>
+
         <p class="section-subtitle">
-          Nous allions expertise technique, proximité et accompagnement pour offrir des solutions concrètes,
-          utiles et durables.
+          Nous allions expertise technique, proximité et accompagnement
+          pour offrir des solutions concrètes, utiles et durables.
         </p>
       </div>
 
       <div class="row g-4">
+
         <div class="col-md-6 col-lg-3">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-lightning-charge"></i></div>
+            <div class="advantage-icon">
+              <i class="bi bi-lightning-charge"></i>
+            </div>
+
             <h5>Réactivité</h5>
+
             <p class="mb-0">
-              Une équipe disponible pour comprendre rapidement vos besoins et proposer des réponses adaptées.
+              Une équipe disponible pour comprendre vos besoins
+              et proposer des réponses adaptées.
             </p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-gear-wide-connected"></i></div>
+            <div class="advantage-icon">
+              <i class="bi bi-gear-wide-connected"></i>
+            </div>
+
             <h5>Solutions sur mesure</h5>
+
             <p class="mb-0">
-              Chaque projet est pensé selon votre réalité métier, vos objectifs et vos contraintes opérationnelles.
+              Chaque projet est pensé selon votre réalité métier,
+              vos objectifs et vos contraintes opérationnelles.
             </p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-shield-check"></i></div>
+            <div class="advantage-icon">
+              <i class="bi bi-shield-check"></i>
+            </div>
+
             <h5>Fiabilité</h5>
+
             <p class="mb-0">
-              Nous concevons des solutions stables, sécurisées et évolutives pour accompagner votre croissance.
+              Nous concevons des solutions stables, sécurisées
+              et évolutives pour accompagner votre croissance.
             </p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-people"></i></div>
+            <div class="advantage-icon">
+              <i class="bi bi-people"></i>
+            </div>
+
             <h5>Accompagnement</h5>
+
             <p class="mb-0">
-              Nous restons à vos côtés avant, pendant et après la mise en place de vos solutions numériques.
+              Nous vous accompagnons avant, pendant et après
+              la mise en place de vos solutions numériques.
             </p>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- SERVICES -->
   <section class="section" id="services">
     <div class="container">
+
       <div class="text-center mb-5">
         <div class="small-title">Nos services</div>
-        <h2 class="section-title">Des expertises pensées pour votre croissance</h2>
+
+        <h2 class="section-title">
+          Des expertises pensées pour votre croissance
+        </h2>
+
         <p class="section-subtitle">
-          Nous mettons à votre disposition des compétences techniques et créatives
-          pour construire des solutions utiles, robustes et professionnelles.
+          Depuis Matadi, nous proposons des services de développement logiciel,
+          d'administration de bases de données, de conception graphique
+          et de réseaux informatiques.
         </p>
       </div>
 
       <div class="row g-4">
+
         <div class="col-lg-6 col-xl-3">
           <div class="card-soft">
-            <div class="service-image software"><i class="bi bi-code-slash"></i></div>
-            <div class="icon-box"><i class="bi bi-laptop"></i></div>
+
+            <div class="service-image software">
+              <i class="bi bi-code-slash"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="bi bi-laptop"></i>
+            </div>
+
             <h4>Génie logiciel & développement</h4>
+
             <ul class="service-list mt-3">
               <li>Conception de sites web professionnels</li>
-              <li>Développement d’applications web</li>
-              <li>Création d’applications desktop</li>
-              <li>Développement d’applications mobiles</li>
+              <li>Développement d'applications web</li>
+              <li>Création d'applications desktop</li>
+              <li>Développement d'applications mobiles</li>
               <li>Solutions métiers personnalisées</li>
             </ul>
+
           </div>
         </div>
 
         <div class="col-lg-6 col-xl-3">
           <div class="card-soft">
-            <div class="service-image database"><i class="bi bi-database-gear"></i></div>
-            <div class="icon-box"><i class="bi bi-server"></i></div>
+
+            <div class="service-image database">
+              <i class="bi bi-database-gear"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="bi bi-server"></i>
+            </div>
+
             <h4>Bases de données</h4>
+
             <ul class="service-list mt-3">
               <li>Analyse et conception de bases de données</li>
               <li>Déploiement et sécurisation</li>
               <li>Maintenance et optimisation des performances</li>
               <li>Systèmes centralisés et distribués</li>
             </ul>
+
           </div>
         </div>
 
         <div class="col-lg-6 col-xl-3">
           <div class="card-soft">
-            <div class="service-image design"><i class="bi bi-palette2"></i></div>
-            <div class="icon-box"><i class="bi bi-brush"></i></div>
+
+            <div class="service-image design">
+              <i class="bi bi-palette2"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="bi bi-brush"></i>
+            </div>
+
             <h4>Infographie & design</h4>
+
             <ul class="service-list mt-3">
               <li>Création de logos</li>
-              <li>Conception d’affiches professionnelles</li>
+              <li>Conception d'affiches professionnelles</li>
               <li>Identité visuelle</li>
               <li>Supports de communication</li>
             </ul>
+
           </div>
         </div>
 
         <div class="col-lg-6 col-xl-3">
           <div class="card-soft">
-            <div class="service-image network"><i class="bi bi-diagram-3"></i></div>
-            <div class="icon-box"><i class="bi bi-router"></i></div>
+
+            <div class="service-image network">
+              <i class="bi bi-diagram-3"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="bi bi-router"></i>
+            </div>
+
             <h4>Réseaux informatiques</h4>
+
             <ul class="service-list mt-3">
               <li>Installation et configuration réseau</li>
               <li>Administration des équipements réseau</li>
@@ -619,26 +824,37 @@
               <li>Maintenance et assistance technique</li>
               <li>Interconnexion et partage de ressources</li>
             </ul>
+
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- APPROCHE -->
   <section class="section bg-light">
     <div class="container">
       <div class="row align-items-center g-4">
+
         <div class="col-lg-6">
           <div class="small-title">Pourquoi nous choisir ?</div>
-          <h2 class="section-title text-start">Une approche concrète, locale et orientée résultats</h2>
+
+          <h2 class="section-title text-start">
+            Une approche concrète, locale et orientée résultats
+          </h2>
+
           <p>
-            Nous concevons des solutions adaptées à vos réalités, avec un fort accent sur la qualité,
-            l’accompagnement et la compréhension de vos besoins métier.
+            Depuis Matadi, au Kongo Central, nous concevons des solutions
+            adaptées aux réalités des entreprises et organisations de la RDC,
+            avec un accent sur la qualité, l'accompagnement et la compréhension
+            des besoins métier.
           </p>
+
           <ul class="check-list">
             <li>Approche orientée solution</li>
             <li>Développements sur mesure</li>
-            <li>Respect des délais et des exigences</li>
+            <li>Respect des exigences</li>
             <li>Support technique et accompagnement</li>
             <li>Compréhension des besoins locaux</li>
           </ul>
@@ -646,170 +862,368 @@
 
         <div class="col-lg-6">
           <div class="card-soft">
+
             <h4 class="mb-3">Ce que nous apportons</h4>
+
             <p>
-              Au-delà du développement, DevSoft-Corporation vous aide à structurer vos idées,
-              numériser vos processus et bâtir des outils utiles à long terme.
+              Au-delà du développement, DevSoft-Corporation vous aide
+              à structurer vos idées, numériser vos processus et bâtir
+              des outils utiles à long terme.
             </p>
+
             <p class="mb-0">
-              Notre objectif est de transformer vos besoins en solutions simples, efficaces et professionnelles.
+              Notre objectif est de transformer vos besoins en solutions
+              simples, efficaces et professionnelles.
             </p>
+
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- PROJET PHARE -->
   <section class="section" id="projects">
     <div class="container">
+
       <div class="text-center mb-5">
         <div class="small-title">Projet phare</div>
-        <h2 class="section-title">VoteApp Barreau : une solution conçue pour le Barreau du Kongo Central</h2>
+
+        <h2 class="section-title">
+          VoteApp Barreau : une solution conçue pour le Barreau du Kongo Central
+        </h2>
+
         <p class="section-subtitle">
-          DevSoft-Corporation met en avant VoteApp Barreau, une application web pensée pour moderniser,
-          sécuriser et professionnaliser l’organisation des votes au sein du Barreau du Kongo Central.
+          DevSoft-Corporation met en avant VoteApp Barreau,
+          une application web pensée pour moderniser, sécuriser
+          et professionnaliser l'organisation des votes au sein
+          du Barreau du Kongo Central.
         </p>
       </div>
 
       <div class="row g-4">
+
         <div class="col-lg-6">
           <div class="project-card">
+
             <div class="top">
               <h4 class="mb-2">VoteApp Barreau</h4>
-              <p class="mb-0">Solution de vote numérique pour le Barreau du Kongo Central</p>
-            </div>
-            <div class="body">
-              <p>
-                VoteApp Barreau est une plateforme web développée pour faciliter l’organisation des élections,
-                améliorer la transparence du processus électoral et offrir une gestion claire des différents tours de vote.
-              </p>
+
               <p class="mb-0">
-                Cette solution met en valeur la fiabilité, la sécurité, la traçabilité
-                et la modernisation des pratiques électorales au sein du Barreau du Kongo Central.
+                Solution de vote numérique pour le Barreau du Kongo Central
               </p>
+            </div>
+
+            <div class="body">
+
+              <p>
+                VoteApp Barreau est une plateforme web développée
+                pour faciliter l'organisation des élections, améliorer
+                la transparence du processus électoral et offrir
+                une gestion claire des différents tours de vote.
+              </p>
+
+              <p class="mb-0">
+                Cette solution met en valeur la fiabilité, la sécurité,
+                la traçabilité et la modernisation des pratiques électorales
+                au sein du Barreau du Kongo Central.
+              </p>
+
             </div>
           </div>
         </div>
 
         <div class="col-lg-6">
           <div class="project-card">
+
             <div class="top">
               <h4 class="mb-2">Notre vision pour les barreaux</h4>
-              <p class="mb-0">Digitaliser les activités des barreaux en RDC et en Afrique</p>
-            </div>
-            <div class="body">
-              <p>
-                À travers VoteApp Barreau, DevSoft-Corporation porte une vision ambitieuse :
-                accompagner la digitalisation progressive de toutes les activités des barreaux
-                en République Démocratique du Congo.
-              </p>
+
               <p class="mb-0">
-                Notre ambition est d’aller encore plus loin, en proposant à terme des solutions numériques
-                adaptées aux barreaux d’Afrique, afin de contribuer à une gouvernance plus moderne,
-                efficace, transparente et accessible.
+                Digitaliser les activités des barreaux en RDC et en Afrique
               </p>
+            </div>
+
+            <div class="body">
+
+              <p>
+                À travers VoteApp Barreau, DevSoft-Corporation porte
+                une vision ambitieuse : accompagner la digitalisation
+                progressive des activités des barreaux en République
+                démocratique du Congo.
+              </p>
+
+              <p class="mb-0">
+                Notre ambition est de proposer à terme des solutions
+                numériques adaptées aux barreaux d'Afrique afin de contribuer
+                à une gouvernance plus moderne, efficace et accessible.
+              </p>
+
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- EQUIPE -->
   <section class="section bg-light" id="team">
     <div class="container">
+
       <div class="text-center mb-5">
         <div class="small-title">Notre équipe</div>
-        <h2 class="section-title">Une équipe jeune, dynamique et tournée vers l’innovation</h2>
+
+        <h2 class="section-title">
+          Une équipe jeune, dynamique et tournée vers l'innovation
+        </h2>
+
         <p class="section-subtitle">
-          DevSoft-Corporation s’appuie sur une équipe de jeunes passionnés, créatifs et engagés,
-          prête à relever les défis numériques d’aujourd’hui et de demain.
+          DevSoft-Corporation s'appuie sur des compétences en développement,
+          bases de données, réseaux informatiques et design numérique.
         </p>
       </div>
 
       <div class="row g-4">
+
         <div class="col-md-4">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-stars"></i></div>
+
+            <div class="advantage-icon">
+              <i class="bi bi-stars"></i>
+            </div>
+
             <h5>Jeunesse & créativité</h5>
+
             <p class="mb-0">
-              Notre force réside dans notre énergie, notre créativité et notre volonté d’apporter
-              des idées nouvelles à chaque projet, notamment à travers VoteApp Barreau.
+              Notre force réside dans notre énergie, notre créativité
+              et notre volonté d'apporter des idées nouvelles à chaque projet.
             </p>
+
           </div>
         </div>
 
         <div class="col-md-4">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-laptop"></i></div>
+
+            <div class="advantage-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+
             <h5>Compétences variées</h5>
+
             <p class="mb-0">
-              Notre équipe réunit des profils en développement, bases de données,
-              réseaux informatiques et design pour offrir des solutions complètes.
+              Notre équipe réunit des compétences en développement,
+              bases de données, réseaux informatiques et design.
             </p>
+
           </div>
         </div>
 
         <div class="col-md-4">
           <div class="advantage-card">
-            <div class="advantage-icon"><i class="bi bi-rocket-takeoff"></i></div>
-            <h5>Vision d’avenir</h5>
+
+            <div class="advantage-icon">
+              <i class="bi bi-rocket-takeoff"></i>
+            </div>
+
+            <h5>Vision d'avenir</h5>
+
             <p class="mb-0">
-              Nous croyons en une technologie accessible, utile et durable, capable
-              d’accompagner efficacement la croissance de nos clients ainsi que la
-              transformation numérique des barreaux en RDC puis en Afrique.
+              Nous croyons en une technologie accessible, utile et durable,
+              capable d'accompagner la croissance de nos clients
+              et la transformation numérique en RDC.
             </p>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <div class="small-title">Questions fréquentes</div>
+
+        <h2 class="section-title">
+          En savoir plus sur DevSoft-Corporation
+        </h2>
+
+        <p class="section-subtitle">
+          Retrouvez les réponses aux questions les plus fréquentes
+          concernant nos services et notre activité.
+        </p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+
+          <div class="about-box">
+
+            <h5>Où se trouve DevSoft-Corporation ?</h5>
+
+            <p>
+              DevSoft-Corporation est basée à Matadi,
+              dans la province du Kongo Central,
+              en République démocratique du Congo.
+            </p>
+
+            <h5 class="mt-4">
+              Quels services informatiques proposez-vous ?
+            </h5>
+
+            <p>
+              Nous proposons des services de développement de sites web,
+              d'applications web, desktop et mobiles, d'administration
+              de bases de données, de réseaux informatiques,
+              d'infographie et de design numérique.
+            </p>
+
+            <h5 class="mt-4">
+              Pouvez-vous développer un logiciel sur mesure ?
+            </h5>
+
+            <p>
+              Oui. DevSoft-Corporation accompagne les organisations
+              dans la conception de solutions métiers personnalisées,
+              selon leurs besoins et leurs objectifs.
+            </p>
+
+            <h5 class="mt-4">
+              Travaillez-vous uniquement à Matadi ?
+            </h5>
+
+            <p>
+              L'entreprise est basée à Matadi et peut étudier
+              des projets provenant d'autres villes de la RDC
+              selon leur nature et les modalités d'intervention.
+            </p>
+
+            <h5 class="mt-4">
+              Comment demander un devis ?
+            </h5>
+
+            <p class="mb-0">
+              Vous pouvez nous contacter par email ou WhatsApp
+              pour présenter votre projet, votre besoin
+              ou votre cahier des charges.
+            </p>
+
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section class="section" id="contact">
     <div class="container">
+
       <div class="contact-wrap">
         <div class="row g-4 align-items-start">
+
           <div class="col-lg-12">
+
             <div class="small-title">Contact</div>
-            <h2 class="section-title text-start">Parlons de votre projet</h2>
+
+            <h2 class="section-title text-start">
+              Parlons de votre projet
+            </h2>
+
             <p>
-              Vous avez besoin d’un site web, d’une application, d’une base de données,
-              d’un service réseau ou d’un visuel professionnel ?
+              Vous avez besoin d'un site web, d'une application,
+              d'une base de données, d'un service réseau
+              ou d'un visuel professionnel ?
               Contactez DevSoft-Corporation pour échanger sur votre besoin.
             </p>
 
             <div class="mt-4 mb-4">
-              <p class="mb-2"><strong>Email :</strong> devsoft.corp2021@gmail.com</p>
-              <p class="mb-2"><strong>Téléphone 1 :</strong> +243 850 201 613</p>
-              <p class="mb-2"><strong>Téléphone 2 :</strong> +243 813 940 377</p>
-              <p class="mb-2"><strong>Adresse :</strong> Matadi, Kongo Central, RDC</p>
-              <p class="mb-2"><strong>Horaires :</strong> Du lundi au vendredi de 08h à 16h</p>
-              <p class="mb-0"><strong>Samedi :</strong> de 09h à 14h</p>
+
+              <p class="mb-2">
+                <strong>Email :</strong>
+                devsoft.corp2021@gmail.com
+              </p>
+
+              <p class="mb-2">
+                <strong>Téléphone 1 :</strong>
+                +243 850 201 613
+              </p>
+
+              <p class="mb-2">
+                <strong>Téléphone 2 :</strong>
+                +243 813 940 377
+              </p>
+
+              <p class="mb-2">
+                <strong>Adresse :</strong>
+                Matadi, Kongo Central, RDC
+              </p>
+
+              <p class="mb-2">
+                <strong>Horaires :</strong>
+                Du lundi au vendredi de 08h à 16h
+              </p>
+
+              <p class="mb-0">
+                <strong>Samedi :</strong>
+                de 09h à 14h
+              </p>
+
             </div>
 
             <div class="row g-3 mt-2">
+
               <div class="col-md-6">
                 <div class="card-soft">
-                  <div class="icon-box"><i class="bi bi-envelope-paper"></i></div>
+
+                  <div class="icon-box">
+                    <i class="bi bi-envelope-paper"></i>
+                  </div>
+
                   <h4>Nous écrire par email</h4>
+
                   <p>
-                    Écrivez-nous directement par email pour nous présenter votre besoin,
-                    votre demande ou votre cahier des charges.
+                    Écrivez-nous directement par email pour nous présenter
+                    votre besoin, votre demande ou votre cahier des charges.
                   </p>
-                  <a href="mailto:devsoft.corp2021@gmail.com" class="btn btn-brand">Envoyer un mail</a>
+
+                  <a href="mailto:devsoft.corp2021@gmail.com"
+                     class="btn btn-brand">
+                    Envoyer un mail
+                  </a>
+
                 </div>
               </div>
 
               <div class="col-md-6">
                 <div class="card-soft">
-                  <div class="icon-box"><i class="bi bi-whatsapp"></i></div>
+
+                  <div class="icon-box">
+                    <i class="bi bi-whatsapp"></i>
+                  </div>
+
                   <h4>Nous écrire sur WhatsApp</h4>
+
                   <p>
-                    Écrivez-nous rapidement sur WhatsApp pour discuter directement
-                    de votre projet avec notre équipe.
+                    Écrivez-nous rapidement sur WhatsApp pour discuter
+                    directement de votre projet avec notre équipe.
                   </p>
-                  <a href="https://wa.me/243850201613" target="_blank" class="btn btn-brand">Ouvrir WhatsApp</a>
+
+                  <a href="https://wa.me/243850201613"
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     class="btn btn-brand">
+                    Ouvrir WhatsApp
+                  </a>
+
                 </div>
               </div>
+
             </div>
           </div>
         </div>
@@ -817,17 +1231,34 @@
     </div>
   </section>
 
-  <footer>
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <p class="mb-0">© 2026 DevSoft-Corporation. Tous droits réservés.</p>
-      <p class="mb-0">Conçu pour valoriser votre transformation digitale.</p>
-    </div>
-  </footer>
+</main>
 
-  <a href="https://wa.me/243850201613" class="whatsapp-float" target="_blank" aria-label="WhatsApp DevSoft">
-    <i class="bi bi-whatsapp"></i>
-  </a>
+<!-- PIED DE PAGE -->
+<footer>
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <p class="mb-0">
+      © 2026 DevSoft-Corporation. Tous droits réservés.
+    </p>
+
+    <p class="mb-0">
+      Conçu pour valoriser votre transformation numérique.
+    </p>
+
+  </div>
+</footer>
+
+<!-- WhatsApp flottant -->
+<a href="https://wa.me/243850201613"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contacter DevSoft-Corporation sur WhatsApp">
+
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
